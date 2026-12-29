@@ -1,137 +1,111 @@
-<!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Soham%20Ramshette&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CE%20-%20Cybersecurity%20and%20AI%20Builder&descAlignY=62&descSize=18" width="100%" alt="Header Banner" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08152e,100:0891b2&height=220&section=header&text=Soham%20Ramshette&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI,%20cybersecurity%20and%20full-stack%20builder&descAlignY=60&descSize=18" width="100%" alt="Soham Ramshette"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=0891B2&center=true&vCenter=true&width=600&lines=%24+build+--secure+--ship;Exploring+Post-Quantum+Cryptography;Building+Agentic+AI+workflows" alt="Typing animation"/>
+
+<br/><br/>
+
+<a href="https://sohamramshette.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0891b2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/soham-ramshette-23096a383"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://instagram.com/soham_ramshette"><img src="https://img.shields.io/badge/Instagram-be185d?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://fb.com/soham.ramshette"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+<a href="mailto:sohamramshette2007@gmail.com"><img src="https://img.shields.io/badge/Email-b91c1c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<br/>
+
+<b>B.Tech Software Engineering · At GFG Club, MITAOE</b>
+
 </div>
 
-<!-- Animated Typing SVG -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+AI+%26+Cybersecurity+Solutions;Exploring+Post-Quantum+Cryptography+%26+Agentic+AI;Scripting+Tech+Friday+Reels+%40+GFG+Club+MITAOE;Chasing+PRs+in+Code+%26+the+Gym+(155kg+Deadlift)" alt="Typing SVG" />
-  </a>
-</p>
+## 👋 About me
 
-<!-- Top Badges: Profile Views, Followers, Repo Count, Stars -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sohamramshette&label=Profile%20Views&color=0284c7&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/sohamramshette?label=Followers&style=for-the-badge&color=1e3a8a&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/sohamramshette?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&color=f59e0b&logo=github" alt="Total Stars" />
-  <a href="https://sohamramshette.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-sohamramshette.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-</p>
+```yaml
+building:      [PlaceIQ, ScamShield AI, AICTE VerifyAI, Gym Automation, Agentic AI workflows]
+learning:      [Cybersecurity, Post-Quantum Cryptography, Token-efficient AI]
+collaborate:   Open-source security tools, AI/ML and full-stack projects
+ask_me_about:  [C, C++, Python, Java, React, FastAPI, Fedora Linux, Tech content]
+```
 
+## 🚀 Flagship projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/sohamramshette">🎯 PlaceIQ</a></h3>
+<p>Intelligent placement and campus workflows with analytics. My flagship SKH project.</p>
+<p><code>Full-Stack</code> <code>AI</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/sohamramshette">🛡️ ScamShield AI</a></h3>
+<p>Detects and prevents cyber fraud across a mobile app, backend API and browser extension.</p>
+<p><code>Kotlin</code> <code>FastAPI</code> <code>IBM Granite</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/sohamramshette">✅ AICTE VerifyAI</a></h3>
+<p>Checks documents with OCR and tamper detection, with evidence-linked audit trails and human review. SIH26261.</p>
+<p><code>React</code> <code>FastAPI</code> <code>PaddleOCR</code> <code>PostgreSQL</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/sohamramshette">🏦 AICTE FDR Portal</a></h3>
+<p>Extracts deposit details, flags mismatches and sends renewal alerts, with role-based reviews. SIH26265.</p>
+<p><code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>Sarvam AI</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/sohamramshette">🌍 AirLens</a></h3>
+<p>A living digital twin of Pune and PCMC to map pollution, predict risk and simulate policy.</p>
+<p><code>Data Analytics</code> <code>Geospatial</code></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/sohamramshette">⚡ Flame 2.0</a></h3>
+<p>Cut LLM usage from 40,000 to 10,000 tokens by scanning regions instead of full pages.</p>
+<p><code>Python</code> <code>OCR</code> <code>AI Optimization</code></p>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>📂 14 more engineering and academic projects</b></summary>
 <br/>
 
-## 👨‍💻 About Me
+| Project | What it does |
+| :-- | :-- |
+| [**Gym Automation**](https://github.com/sohamramshette) | Manages gym workflows, members and tracking |
+| [**Fake Document Detection**](https://github.com/sohamramshette) | Uses OCR to spot tampered or fraudulent documents |
+| [**MedSync System**](https://github.com/sohamramshette) | Healthcare system design with UML use-case and process flows |
+| [**Unified Campus Platform**](https://github.com/sohamramshette) | Moodle, ERP, attendance and online learning in one portal |
+| [**GitHub Sentiment Analysis**](https://github.com/sohamramshette) | Reads commit emotions to trace bugs and regressions |
+| [**AI Quiz Platform**](https://github.com/sohamramshette) | Live AI-powered test rooms joined by code |
+| [**Blockchain Voting System**](https://github.com/sohamramshette) | One vote per person, fully traceable |
+| [**Jarvis**](https://github.com/sohamramshette) | Personal AI assistant for task automation |
+| [**AirStrike**](https://github.com/sohamramshette) | Java space shooter covering four CS subjects |
+| [**EVS Litter Detector**](https://github.com/sohamramshette) | Real-time litter detection with OpenCV |
+| [**Traffic Light Simulator**](https://github.com/sohamramshette) | Hardware digital electronics controller |
+| [**Chemical SMILE**](https://github.com/sohamramshette) | Chemistry tool built on SMILES notation |
+| [**Live Location**](https://github.com/sohamramshette) | Educational security demo of link-based location and camera capture |
+| [**Personal Portfolio**](https://sohamramshette.vercel.app/) | Responsive site with my projects, skills and contact links |
 
-- 🔭 I’m currently working on **Gym Automation** & **ScamShield AI**
-- 🌱 I’m currently learning **Cybersecurity, Post-Quantum Cryptography & Agentic AI workflows**
-- 👯 I’m looking to collaborate on **Open-source Cybersecurity tools, AI/ML & Agentic AI projects**
-- 🤝 I’m looking for help with **Advanced Cybersecurity, Cryptography & Full-Stack deployment**
-- 🎥 Co-producing weekly **Tech Friday** reels for the **GFG Club @ MITAOE**
-- 💬 Ask me about **C, C++, Python, Linux (Fedora), HTML/CSS/JS & Tech Content Creation**
-- 📫 Reach me at: **[sohamramshette2007@gmail.com](mailto:sohamramshette2007@gmail.com)**
+</details>
 
-<br/>
+## 🧰 Tech stack
 
-## 🚀 Featured Projects
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[ScamShield AI](https://github.com/sohamramshette)** | AI-powered cyber fraud detection & prevention platform with real-time analysis across mobile, backend, and browser extension. | `Kotlin` `FastAPI` `IBM Granite` `Python` |
-| **[Gym Automation](https://github.com/sohamramshette)** | Automation system designed to streamline gym workflows, member management, and tracking. | `Node.js` `React` `MongoDB` `Tailwind` |
-| **[Fake Document Detection](https://github.com/sohamramshette)** | Document verification pipeline integrating OCR (`surya-ocr-2`) to detect tampered or fraudulent documents. | `Python` `OpenCV` `OCR` `ML` |
-| **[MedSync System](https://github.com/sohamramshette)** | Healthcare management system architecture featuring complete UML use-case and process-flow workflows. | `System Design` `SQL` `Web Stack` |
-| **[Personal Portfolio](https://sohamramshette.vercel.app/)** | Clean, responsive developer portfolio showcasing projects, skills, and contact links. | `HTML5` `CSS3` `JavaScript` `Vercel` |
-
-> *Tip: Replace the `https://github.com/sohamramshette` links in the table above with the direct links to each repository once pushed.*
-
-<br/>
-
-## 🛠️ Languages & Tools
-
-<p align="center">
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-  <br/>
-  <!-- Frontend & Backend -->
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" />
-  <br/>
-  <!-- Data, ML & Databases -->
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/MS_SQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" />
-  <br/>
-  <!-- DevOps, Cloud & Tools -->
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-</p>
-
-<br/>
-
-## 📊 GitHub Analytics
-
-<!-- Stats & Top Languages Side-by-Side -->
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sohamramshette&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Soham's GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohamramshette&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-</p>
-
-<!-- Contribution Streak -->
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sohamramshette&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
-</p>
-
-<!-- Contribution Activity Graph -->
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sohamramshette&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Soham's Contribution Activity Graph" />
-</p>
-
-<!-- GitHub Profile Trophies -->
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=sohamramshette&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" width="100%" alt="GitHub Trophies" />
-  </a>
-</p>
-
-<br/>
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/soham-ramshette-23096a383" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/soham_ramshette" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://fb.com/soham.ramshette" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="mailto:sohamramshette2007@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
-
-<!-- Footer Wave -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%" alt="Footer Banner" />
+<img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,ts,kotlin,html,css,tailwind,react,vite,nextjs&perline=13" alt="Languages and frontend"/>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,opencv,sklearn,mongodb,postgres,supabase,mysql,sqlite&perline=13" alt="Backend, ML and databases"/>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=linux,docker,firebase,git,postman,figma&perline=13" alt="Tools"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn"/>
+<img src="https://img.shields.io/badge/MS_SQL-CC2927?style=for-the-badge" alt="MS SQL"/>
+</div>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08152e,100:0891b2&height=100&section=footer" width="100%" alt="Footer"/>
 </div>
