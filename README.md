@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Soham Ramshette"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08152e,100:0891b2&height=220&section=header&text=Soham%20Ramshette&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI,%20cybersecurity%20and%20full-stack%20builder&descAlignY=60&descSize=18" width="100%" alt="Soham Ramshette"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=%24+build+--secure+--ship;Exploring+Post-Quantum+Cryptography;Building+Agentic+AI+workflows" alt="Typing animation"/>
 
 <br/><br/>
 
@@ -12,7 +14,7 @@
 
 <br/>
 
-<b>B.Tech CE · Team Rudraksha_1 (SIH) · Tech Friday reels at GFG Club, MITAOE</b>
+<b>B.Tech Software Engineering | GFG Club|  MITAOE</b>
 
 </div>
 
